@@ -1,0 +1,5 @@
+primary/vectors/*.u32
+*.tar.zst
+*.u32.zst
+__pycache__/
+*.pyc

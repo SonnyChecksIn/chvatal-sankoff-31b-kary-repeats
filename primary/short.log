@@ -1,0 +1,3 @@
+3 5 3 59049 20020 pairs and distinct retained paths PASS, lowerings 0
+5 3 3 15625 2896 pairs and distinct retained paths PASS, lowerings 0
+4 4 3 65536 15125 pairs and distinct retained paths PASS, lowerings 5940
